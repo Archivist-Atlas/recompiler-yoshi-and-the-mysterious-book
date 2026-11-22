@@ -1,0 +1,4 @@
+/* The application manifest of the executable (totk.manifest) and its icon (yoshi.ico). tools/build_game.py compiles
+   it with the runtime objects, so it is also a member of libtotkrt.a, which the release links with --whole-archive. */
+1 24 "totk.manifest"
+1 ICON "yoshi.ico"

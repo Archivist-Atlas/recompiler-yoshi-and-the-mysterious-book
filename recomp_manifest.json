@@ -1,0 +1,41 @@
+{
+  "id": "yoshi-and-the-mysterious-book",
+  "name": "Yoshi and the Mysterious Book",
+  "recompiler_name": "pcdinobuds / yoshi4pc (nawnie)",
+  "title_ids": [
+    "0400245021D2C000",
+    "0400245021D2C800"
+  ],
+  "supported_versions": [
+    131072
+  ],
+  "expected_builds": [
+    {
+      "version": 131072,
+      "label": "Update 1.0.2 (v131072)",
+      "nso_build_ids": {
+        "main": "893c30e75521afb8b23326eb6aa0e2dc",
+        "rtld": "2672a2ebb3fd162a42916107bcd8267c70bd08e0",
+        "sdk": "820cd7d096aac448693f504400cc2375416d1d3b",
+        "subsdk0": "95e1bacb2ad2b6f83b671ba4022c3893fe91a3fd",
+        "subsdk1": "2440dd6fdaaff65f9afb1aa31c5930983e466748",
+        "subsdk2": "2f1ad4154aecbb0c128030906af676856fc26642"
+      },
+      "exefs_sha256": {
+        "main": "47c266ddf156177a411d43d3cbbbff7ea96aaae21a021ef75915598e52a1502f",
+        "main.npdm": "95574608f876767c866f698c2bd2777b5eedc5086a3786912a5a7c9ce68ec91d",
+        "rtld": "b01d53da100a51eb40d408d7011cd5b09d7f4ee2578ef536d089855b51ee5e0f",
+        "sdk": "4617761033cab45951a19fa7797fa79ad691c46f324048f832484877d3df034c",
+        "subsdk0": "86fa5ec126d41f9c89bf332d84032476b033168f133cb8cdcc83ad12e33cbca4",
+        "subsdk1": "0c02d2050f52a26462e3859b15395749d0867fe418624538631dd8e7026dd2d8",
+        "subsdk2": "8f72c818479fa3410020a9c7bffe8dd2f6224d16f366bd0fe73adeb0201e0dee"
+      }
+    }
+  ],
+  "default_output_subdir": "Yoshi and the Mysterious Book",
+  "shortcut_name": "Yoshi and the Mysterious Book",
+  "windows_entrypoint": "install.ps1",
+  "script": "install.ps1",
+  "icon": "game_icon.ico",
+  "description": "Recompile Yoshi and the Mysterious Book (Nintendo Switch 2, Ver. 1.0.2 / v131072 depuis votre .nup ou dossier exefs/romfs) en exécutable Windows PC natif (Vulkan, mode fenêtré 720p par défaut, plein écran via F11, Échap pour quitter)."
+}
